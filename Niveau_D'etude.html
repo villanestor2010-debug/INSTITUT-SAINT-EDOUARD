@@ -1,207 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niveau d'Étude</title>
-    <link rel="shortcut icon" href="images/logo.ico" type="image/x-icon">
-    <link rel="stylesheet" href="Niveau_D'etude.css">
+    <title>Niveaux d'étude — Institut Saint-Édouard</title>
+    <link rel="shortcut icon" href="Images/logo.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-<header class="header">
-        <div class="identite">
-            <img src="Images/logo.ico" class="logo" alt="Logo">
+    <header class="header">
+        <a href="index.html" class="identite">
+            <img src="Images/logo.ico" class="logo" alt="Logo Institut Saint-Édouard">
             <div class="identite-texte">
-                <h1>Institut Saint-Edouard</h1>
-                <p>
-                    Archidiocèse de Kinshasa
-                </p>
-                    <p>
-                        <strong>ECOLE CONVENTIONNEE CATHOLIQUE</strong>
-                    </p>
+                <h1>Institut Saint-Édouard</h1>
+                <p>Archidiocèse de Kinshasa</p>
+                <p><strong>ÉCOLE CONVENTIONNÉE CATHOLIQUE</strong></p>
             </div>
-        </div>
-
+        </a>
         <div class="navigation">
-            <button class="menu-btn" id="menuBtn"
-                aria-expanded="false" aria-controls="nav">
+            <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">
                 <span class="menu-icon">☰</span> MENU
             </button>
-
             <nav class="nav" id="nav">
-                <a href="index.html">Accueil</a>
-                <a href="Niveau_D'etude.html">Niveau D'étude</a>
-                <a href="Activite_Scolaire.html">Activité Scolaire</a>
-                <a href="inscription.html">Inscription</a>
-                <a href="Enseignant.html">Enseignant</a>
-                <a href="Galerie.html">Galerie</a>
-                <a href="contact.html">Contact</a>
-                <a href="A_propos.html">À propos</a>
-
+                <a href="index.html" class="">Accueil</a>
+                <a href="Niveau_D'etude.html" class="active-link">Niveau d'étude</a>
+                <a href="Activite_Scolaire.html" class="">Activités scolaires</a>
+                <a href="Galerie.html" class="">Galerie</a>
+                <a href="Contact.html" class="">Contact</a>
+                <a href="A_propos.html" class="">À propos</a>
             </nav>
         </div>
     </header>
-
-     <div class="retour">
-        <a href="index.html" class="Accueil">Accueil</a> > Niveau D'etude
-    </div>
+    <div class="retour"><a href="index.html">Accueil</a> <span>&rsaquo;</span> <span>Niveau d'étude</span></div>
     <main>
-        <section class="intro">
-        <h1>Niveau d'Étude</h1>
-        <p>A saint Edouard nous disposons de plusieurs niveaux d'étude pour répondre à tous les besoins académiques nécessaires.</p>
-        </section>
-        <section class="niveau">
-            <div class="interne_texte">
-                <h2>Maternelle</h2>
-                    <p>Le niveau maternel est destiné aux enfants de 3 à 6 ans. Il vise à favoriser leur développement global et à les préparer à l'apprentissage scolaire.</p>
-                    <p>A partir de l'âge de 3 ans, les enfants peuvent intégrer notre école maternelle, où ils découvrent un environnement propice à leur développement.
-                    <p>Classe organisée :</p>
-                    <ul>
-                        <li>1<exp>er</exp> Maternelle (3-4 ans)</li>
-                        <li>2<exp>er</exp> Maternelle (4-5 ans)</li>
-                        <li>3<exp>er</exp> Maternelle (5-6 ans)</li>
-                    </ul>
+        <div class="page-hero reveal">
+            <h1>Niveaux d'Étude</h1>
+            <p>Un parcours complet de la Maternelle aux Humanités pour accompagner votre enfant vers le Diplôme d'État et les études supérieures.</p>
+        </div>
+
+        <section class="card-section reveal">
+            <h2>Maternelle (3 à 6 ans)</h2>
+            <p>Un environnement bienveillant pour favoriser l'éveil et préparer l'entrée en primaire.</p>
+            <ul>
+                <li>1<sup>ère</sup> Maternelle (3–4 ans)</li>
+                <li>2<sup>ème</sup> Maternelle (4–5 ans)</li>
+                <li>3<sup>ème</sup> Maternelle (5–6 ans)</li>
+            </ul>
+            <div class="images-row">
+                <img src="Images/maternelle.jpg" alt="Maternelle">
+                <img src="Images/maternelle_2.jpg" alt="Maternelle 2">
+                <img src="Images/maternelle_4.jpg" alt="Maternelle 3">
             </div>
-            
-            <div class="Image">
-                <img src="Images/maternelle.jpg" alt="Image de la maternelle" width="300">
-                <img src="Images/maternelle_2.jpg" alt="Image de la maternelle" width="300">
-                <img src="Images/maternelle_4.jpg" alt="Image de la maternelle" width="300">
-            </div>
-            <a href="galerie.html" class="lien-galerie">Voir les autres images</a>
+            <a href="Galerie.html" class="btn-outline">Voir plus d'images &rarr;</a>
         </section>
 
-        <section class="niveau">
-            <div class="interne_texte">
-                <h2>Primaire</h2>
-                <p>Le niveau primaire est destiné aux enfants de 6 à 11 ans. Il vise à leur fournir les bases solides de l'éducation et à les préparer aux études secondaires.</p>
-                <p>Les enfants peuvent intégrer notre école primaire à partir de l'âge de 6 ans, où ils bénéficient d'un enseignement complet et adapté à leur développement.</p>
-                <p>Classe organisée :</p>
-                <ul>
-                    <li>1<exp>er</exp> Primaire (6-7 ans)</li>
-                    <li>2<exp>er</exp> Primaire (7-8 ans)</li>
-                    <li>3<exp>er</exp> Primaire (8-9 ans)</li>
-                    <li>4<exp>er</exp> Primaire (9-10 ans)</li>
-                    <li>5<exp>er</exp> Primaire (10-11 ans)</li>
-                    <li>6<exp>er</exp> Primaire (11-12 ans)</li>
-                </ul>
-            </div>    
-                <div class="Image">
-                <img src="Images/primaire.jpg" alt="Image de la primaire" width="300">
-                <img src="Images/primaire_2.jpg" alt="Image de la primaire" width="300">
-                <img src="Images/primaire_3.jpg" alt="Image de la primaire" width="300">
-                </div>
-                <a href="galerie.html" class="lien-galerie">Voir les autres images</a>
+        <section class="card-section reveal">
+            <h2>Primaire (6 à 12 ans)</h2>
+            <p>Acquisition des bases fondamentales (lecture, écriture, calcul, sciences) de la 1<sup>ère</sup> à la 6<sup>ème</sup> Primaire jusqu'à l'ENAFEP.</p>
+            <div class="images-row">
+                <img src="Images/primaire.jpg" alt="Primaire">
+                <img src="Images/primaire_2.jpg" alt="Primaire 2">
+                <img src="Images/primaire_3.jpg" alt="Primaire 3">
+            </div>
+            <a href="Galerie.html" class="btn-outline">Voir plus d'images &rarr;</a>
         </section>
 
-        <section class="niveau">
-            <div class="interne_texte">
-                <h2>Secondaire</h2>            
-                    <div>
-                            <h2>
-                                <abbr title="Cycle Terminale de L'Edcuation du Base">CTBE</abbr>
-                            </h2>
-                            <p>Une fois l'ENAFEP obtenu, le Cycle Terminal de l'Education de Base (C.T.E.B.) est la prochaine étape pour votre enfant. 
-                                Ici il s'habitue à avoir plusieurs professeurs dans une même classe. </p>
-                                <p>
-                                    Classe organisée :
-                                </p>
-                        <ul>
-                            <li>7<exp>er</exp> Année (12-13 ans)</li>
-                            <li>8<exp>er</exp> Année (13-14 ans)</li>
-                        </ul>
-                            L'Institut Saint Edouard à travers les classes de 7ème et 8ème préparera votre enfant avec l'aide de ses professeurs qualifiés et compétents à choisir son orientation scolaire et professionnelle après avoir passé le TENASOSP (Test National de Sélection d'Orientation Scolaire et Professionnelle). Votre enfant après cette étape sera apte à commencer les humanités.</p>
-                            <div class="Image">
-                                <img src="Images/CTBE.jpg" alt="Image de la primaire" width="300">
-                                <img src="Images/CTBE_2.jpg" alt="Image de la primaire" width="300">
-                                <img src="Images/CTBE_3.jpg" alt="Image de la primaire" width="300">
-                            </div>
-                            <a href="galerie.html" class="lien-galerie">Voir les autres images</a>
-                    
-                    </div>
-                 <div>
-                    <h2>Humanite</h2>
-                    <p>La dernière étape du parcours scolaire de votre enfant et la plus importante, 
-                        c'est en effet après cet étape que votre enfant obtiendra le Diplôme d'Etat qui lui ouvrira la porte des universités.
-                    </p>
-                    <p>
-                        Classe organisée :
-                    </p>
-                    <ul>
-                        <li>1<exp>er</exp> Humanité (14-15 ans)</li>
-                        <li>2<exp>er</exp> Humanité (15-16 ans)</li>
-                        <li>3<exp>er</exp> Humanité (16-17 ans)</li>
-                        <li>4<exp>er</exp> Humanité (17-18 ans)</li>
-                    </ul>
-                        <p>
-                         De la 1ère à la 4ème, nous formons votre enfant à travers nos 3 sections à se préparer au mieux pour les Examens d'Etat.
-                          Ici, nous faisons tout pour que nos élèves brillent et reflètent l'excellence au niveau national car il en va de la réputation de notre
-                           établissement.
-                        </p>
-                            <div class="Image">
-                                <img src="Images/SCIENCE.jpg" alt="Image de la primaire" width="300">
-                                <img src="Images/LITTE.jpg" alt="Image de la primaire" width="300">
-                                <img src="Images/COMM.jpg" alt="Image de la primaire" width="300">
-                            </div>
-                            <a href="galerie.html" class="lien-galerie">Voir les autres images</a>
-                    <div>
-                        <h3>Section Scientifique</h3>
-                        <p>La section scientifique est destinée aux adolescents de 14 à 18 ans. Elle vise à leur fournir une formation approfondie dans les matières scientifiques et à les préparer à l'enseignement supérieur ou à la vie professionnelle.</p>
-                        <p>La section scientifique, La section des amoureux des mathématiques et de la science, votre enfant ayant un attrait pour ces matières sera comblé en choisissant cette section. Il en apprendra plus sur les Mathématiques, la Physique, la Chimie, la Biologie, la Géométrie Descriptive et bien d'autres cours toujours pour lui assurer l'épanouissement dans ses études.</p>
-                             <div class="Image">
-                                <img src="Images/SC1.jpg" alt="Image de la primaire" width="200">
-                                <img src="Images/SC2.jpg" alt="Image de la primaire" width="200">
-                                <img src="Images/SC3.jpg" alt="Image de la primaire" width="200">
-                            </div>
-                            <a href="galerie.html" class="lien-galerie">Voir les autres images</a>
-                    </div>
-                    <div>
-                        <h3>Section Litteraire</h3>
-                        <p>La section littéraire est destinée aux adolescents de 14 à 18 ans. Elle vise à leur fournir une formation approfondie dans les matières littéraires et à les préparer à l'enseignement supérieur ou à la vie professionnelle.</p>
-                        <p>La section littéraire, Avec son option Latin-Philosophie, ici votre enfant qui se sent attiré par les lettres et les cours de langues aura la possibilité d'approfondir ses connaissances dans ce domaine. Il y apprendra le Latin, la Philosophie, le Français, l'Anglais et bien d'autres cours pour sa formation intégrale.</p>
-                           <div class="Image">
-                                <img src="Images/LITT.jpg" alt="Image de la primaire" width="200">
-                                <img src="Images/8.jpg" alt="Image de la primaire" width="200">
-                                <img src="Images/4.jpg" alt="Image de la primaire" width="200">
-                            </div>
-                            <a href="galerie.html" class="lien-galerie">Voir les autres images</a>
-                    </div>
-                    <div>
-                        <h3>Section Commerciale et gestion</h3>
-                        <p>La section commerciale et gestion est destinée aux adolescents de 14 à 18 ans. Elle vise à leur fournir une formation approfondie dans les matières économiques et commerciales et à les préparer à l'enseignement supérieur ou à la vie professionnelle.</p>
-                        <p>La section technique, Avec son option Sociale, offre aux élèves une formation axée sur les techniques d'animation, les sciences familiales et sociales, …, à travers des cours théoriques mais aussi pratiques. Le tout dans un esprit d’écoute de l’autre et d’entraide. Votre enfant particulièrement doué pour les relations se retrouvera pleinement.</p>
-                          <div class="Image">
-                                <img src="Images/COM1.jpg" alt="Image de la primaire" width="200">
-                                <img src="Images/COM2.jpg" alt="Image de la primaire" width="200">
-                                <img src="Images/COM3.jpg" alt="Image de la primaire" width="200">
-                            </div>
-                            <a href="galerie.html" class="lien-galerie">Voir les autres images</a>
-                    </div>
-                </div>
+        <section class="card-section reveal">
+            <h2>Secondaire &amp; Humanités</h2>
+            <h3>CTEB (7<sup>ème</sup> &amp; 8<sup>ème</sup> année)</h3>
+            <p>Cycle Terminal de l'Éducation de Base préparant au TENASOSP et à l'orientation vers les humanités.</p>
+            <h3>Humanités (1<sup>ère</sup> à 4<sup>ème</sup> année)</h3>
+            <p>Trois sections organisées pour préparer les élèves aux Examens d'État :</p>
+            <ul>
+                <li><strong>Section Scientifique :</strong> Mathématiques, Physique, Chimie, Biologie, Géométrie descriptive.</li>
+                <li><strong>Section Littéraire (Latin-Philo) :</strong> Latin, Philosophie, Français, Anglais et culture générale.</li>
+                <li><strong>Section Commerciale &amp; Gestion :</strong> Comptabilité, Économie, Gestion et techniques commerciales.</li>
+            </ul>
+            <div class="images-row">
+                <img src="Images/SCIENCE.jpg" alt="Scientifique">
+                <img src="Images/LITTE.jpg" alt="Littéraire">
+                <img src="Images/COMM.jpg" alt="Commerciale">
             </div>
+            <a href="Galerie.html" class="btn-outline">Voir plus d'images &rarr;</a>
         </section>
     </main>
-<footer class="footer">
-
-    <div class="footer-navigation">
-        <a href="index.html">Accueil</a>
-        <a href="Niveau_D'etude.html">Niveau D'étude</a>
-        <a href="Activite_Scolaire.html">Activité Scolaire</a>
-        <a href="inscription.html">Inscription</a>
-        <a href="Enseignant.html">Enseignant</a>
-        <a href="Galerie.html">Galerie</a>
-        <a href="contact.html">Contact</a>
-        <a href="A_propos.html">À propos</a>
-    </div>
-
-    <div class="footer-divider"></div>
-
-    <p class="footer-copy">
-        © 2026 <strong>Site Saint-Édouard</strong>.
-        Tous droits réservés.
-    </p>
-
-</footer>
+    <footer class="footer">
+        <div class="footer-navigation">
+            <a href="index.html">Accueil</a>
+            <a href="Niveau_D'etude.html">Niveau d'étude</a>
+            <a href="Activite_Scolaire.html">Activités scolaires</a>
+            <a href="Galerie.html">Galerie</a>
+            <a href="Contact.html">Contact</a>
+            <a href="A_propos.html">À propos</a>
+        </div>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">
+            &copy; 2026 <strong>Institut Saint-Édouard</strong>. Tous droits réservés.<br>
+            <span class="kreatech-credit">Réalisé par <strong>KREATECH</strong> — Créativité • Innovation • Services Numériques</span>
+        </p>
+    </footer>
 </body>
 </html>

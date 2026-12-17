@@ -1,5 +1,8 @@
 :root{
+    --texte-secondaire: #718397;
+
     --bleu-profond: #103654;
+    --rouge: #c51f2a;
 }
 
 * {
@@ -11,7 +14,9 @@
 body {
      font-family: 'Segoe UI', Arial, sans-serif;
     line-height: 1.6;
-        background: #497da5;
+    background: #e1f0fc;
+      background: white;
+ 
 
     color: #000000;
 }
@@ -34,10 +39,14 @@ body {
 
     background: rgba(255, 255, 255, 0.19);
     border-bottom: 1px solid rgba(255,255,255,0.22);
+    text-shadow: 0 1px 5px rgba(0,0,0,1.5);
 
     animation: apparitionHaut 0.9s ease;
 }
 
+a {
+    text-decoration: none;
+}
 
 .identite {
     display: flex;
@@ -46,7 +55,14 @@ body {
 
     flex-shrink: 0;
 
-    animation: apparitionGauche 1s ease;
+        animation: apparitionHaut 0.9s ease;
+
+}
+
+.identite:hover {
+    color: white;
+
+    transform: translateY(-5px);
 }
 
 .logo {
@@ -65,7 +81,7 @@ body {
     text-transform: uppercase;
     margin-bottom: 4px;
 
-    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+
 }
 
 .identite-texte p {
@@ -74,12 +90,13 @@ body {
     font-size: 11px;
     line-height: 1.5;
 
-    text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+
 }
 
 .identite-texte strong {
     color: white;
     font-size: 10px;
+
 }
 
 .navigation {
@@ -94,6 +111,7 @@ body {
 
 .menu-btn {
     display: none;
+
 }
 
 /* Navigation horizontale */
@@ -141,7 +159,7 @@ body {
 }
 
 .retour {
-    background-color: #c51f2a;
+    background-color: #c51f2aee;
     color: #fff;
     padding: 10px 0;
     text-align: center;
@@ -151,7 +169,16 @@ body {
     position: sticky;
 }
 
+.Accueil:hover {
+    color: #fff;
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.2);
+
+}
+
 .Accueil {
+    padding: 2px;
+    border-radius: 5px;
     color: #fff;
     text-decoration: none;
     font-weight: bold;
@@ -161,9 +188,39 @@ section {
     padding: 20px;
     margin: 20px auto;
     max-width: 90%;
-    background-color: #fff;
+
     border-radius: 5px;
     box-shadow: 0 10px 15px rgba(0, 0, 0, 0.9);
+    overflow: hidden;
+}
+
+
+h1 {
+    color: var(--bleu-profond);
+
+}    
+h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: var(--bleu-profond);
+
+}
+
+h3 {
+    color: var(--rouge);
+
+}
+
+p {
+    color: var(--texte-secondaire);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 5px;
 }
 
 .intro {
@@ -171,6 +228,7 @@ section {
     max-width: 95%;
     text-align: center;
     background-color: #e0e0e0be;   
+
 }
 
 h2 {
@@ -178,37 +236,12 @@ h2 {
     margin-bottom: 10px;
 }
 
-abbr {
-    text-decoration: none;
-}
-
-.niveau {
-    background-color: #f9f9f977;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    overflow: auto;
-}
-
-.lien-galerie {
-    display: block;
-    text-align: center;
-    margin-top: 20px;
-    color: #f51a1a;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.Image {
-    margin-top: 20px;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
+.activite {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
-}
-
-.interne_texte {
-    margin-top: 30px;
-    margin-left: 30px;
-    margin-right: 30px;
+    margin-top: 20px;
+    justify-items: center;
 }
 
 .footer {
@@ -249,16 +282,17 @@ abbr {
     color: white;
 
     text-decoration: none;
-
+    border-radius: 5px;
     font-size: 14px;
     font-weight: 600;
+    padding: 1px;
 
     transition: 0.3s;
 }
 
 .footer-navigation a:hover {
     color: white;
-
+    background: rgba(255,255,255,0.2);
     transform: translateY(-3px);
 }
 
@@ -290,6 +324,7 @@ abbr {
 .footer-copy strong {
     color: white;
 }
+
 
 /* ==========================================================================
    MEDIA QUERIES - RESPONSIVE DESIGN (IPHONE, ANDROID, TABLETTE, PC)

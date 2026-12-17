@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="shortcut icon" href="images/logo.ico" type="image/x-icon">
+    <link rel="stylesheet" href="inscription.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="identite">
+            <img src="Images/logo.ico" class="logo" alt="Logo">
+            <div class="identite-texte">
+                <h1>Institut Saint-Edouard</h1>
+                <p>
+                    Archidiocèse de Kinshasa
+                </p>
+                    <p>
+                        <strong>ECOLE CONVENTIONNEE CATHOLIQUE</strong>
+                    </p>
+            </div>
+        </div>
+
+        <div class="navigation">
+            <button class="menu-btn" id="menuBtn"
+                aria-expanded="false" aria-controls="nav">
+                <span class="menu-icon">☰</span> MENU
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="index.html">Accueil</a>
+                <a href="Niveau_D'etude.html">Niveau D'étude</a>
+                <a href="Activite_Scolaire.html">Activité Scolaire</a>
+                           
+                <a href="Galerie.html">Galerie</a>
+                <a href="contact.html">Contact</a>
+                <a href="A_propos.html">À propos</a>
+
+            </nav>
+        </div>
+    </header>
+
+     <div class="retour">
+        <a href="index.html" class="Accueil">Accueil</a> > Inscription
+    </div>
+    <main>
+    <section class="intro">
+        <h1> 
+            Inscription 
+        </h1>
+        <p>
+            Inscrivez votre enfant dans notre établissement afin de lui permettre de s'enrichir, se divertir et apprendre dans notre Institut
+        </p>
+        <p> 
+            Inscrivez votre enfant en ligne avec notre formulaire d'inscription ou prenez rendez vous pour inscrire votre enfant
+        </p>
+    </section>         
+    <section class="Inscription">
+            <h2> 
+                INSCRIPTION EN LIGNE
+            </h2>
+            <form action="" method="POST">
+                <div>
+                    <h3>
+                        Informations sur l'élève 
+                    </h3>
+                    <div class="form">
+                        <input type="text" name="Nom" placeholder="Nom de L'élève"/>
+                        <input type="text" name="Post_Nom" placeholder="Post-Nom de L'élève"/>
+                        <input type="text" name="Prénom" placeholder="Prénom de L'élève"/>
+                        <input type="text" name="Classe" placeholder="Classe de L'élève"/>
+                        <input type="text" name="Lieu_Naissance" placeholder="Lieu de Naissance"/>
+                        <input type="text" name="Date_Naissance" placeholder="Date de Naissance"/>
+
+                        <select name="pays" class="select">
+                            <option value="Masculin">Masculin</option>
+                            <option value="Feminin">Feminin</option>
+                        </select>
+                     
+                     </div>
+                     <input type="submit" value="envoyer le fomulaire d'inscription" class="btn-envoyer-form"/>
+                </div>
+                
+            
+            </form>
+
+    </section>
+    <section class="Inscription">
+            <h2> 
+                INSCRIPTION SUR RENDEZ-VOUS
+            </h2>
+            <p>
+                Contacter nous ! en consultant notre page dedier
+            </p>
+          <button class="contact">
+        <a href="contact.html" class="a">Contact</a>
+          </button>
+    </section>
+
+    </main>
+    
+    <footer class="footer">
+
+    <div class="footer-navigation">
+        <a href="index.html">Accueil</a>
+        <a href="Niveau_D'etude.html">Niveau D'étude</a>
+        <a href="Activite_Scolaire.html">Activité Scolaire</a>
+           
+        <a href="Galerie.html">Galerie</a>
+        <a href="contact.html">Contact</a>
+        <a href="A_propos.html">À propos</a>
+    </div>
+ 
+    <div class="footer-divider"></div>
+
+    <p class="footer-copy">
+        © 2026 <strong>Site Saint-Édouard</strong>.
+        Tous droits réservés.
+    </p>
+
+</footer>
+</body>
+</html>
